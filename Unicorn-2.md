@@ -17,3 +17,8 @@
 * Logging pattern
 
 ## Details? (of each component type)
+
+## Examples
+
+* Regular config
+* Multi-instance Unicorn (e.g. multiple serialization roots for different presets, multiple syncing)
